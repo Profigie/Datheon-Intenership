@@ -1,0 +1,661 @@
+Date,Segment,Country,Product,Budget Net Sales,Budget COGS,Budget Note
+2013-09-01,Channel Partners,Canada,Amarilla,31073.16,8708.34,PLACEHOLDER - replace with real targets
+2013-09-01,Channel Partners,France,VTT,24037.42,6756.85,PLACEHOLDER - replace with real targets
+2013-09-01,Channel Partners,Germany,VTT,26846.84,7081.62,PLACEHOLDER - replace with real targets
+2013-09-01,Channel Partners,Mexico,VTT,11241.82,3079.15,PLACEHOLDER - replace with real targets
+2013-09-01,Channel Partners,United States of America,Amarilla,21327.88,5334.75,PLACEHOLDER - replace with real targets
+2013-09-01,Enterprise,Canada,Carretera,296096.34,327232.22,PLACEHOLDER - replace with real targets
+2013-09-01,Enterprise,France,Carretera,116864.86,132860.14,PLACEHOLDER - replace with real targets
+2013-09-01,Enterprise,Germany,Amarilla,123485.81,131283.69,PLACEHOLDER - replace with real targets
+2013-09-01,Enterprise,Mexico,Amarilla,95950.64,102232.76,PLACEHOLDER - replace with real targets
+2013-09-01,Enterprise,United States of America,Carretera,40351.23,38912.34,PLACEHOLDER - replace with real targets
+2013-09-01,Government,Canada,Paseo,15136.47,11132.81,PLACEHOLDER - replace with real targets
+2013-09-01,Government,Canada,VTT,211537.45,179372.77,PLACEHOLDER - replace with real targets
+2013-09-01,Government,Canada,Velo,52557.31,28190.83,PLACEHOLDER - replace with real targets
+2013-09-01,Government,France,Paseo,7231.73,5621.27,PLACEHOLDER - replace with real targets
+2013-09-01,Government,France,VTT,527191.85,393865.52,PLACEHOLDER - replace with real targets
+2013-09-01,Government,France,Velo,46660.51,26044.49,PLACEHOLDER - replace with real targets
+2013-09-01,Government,Germany,Carretera,7791.55,4589.48,PLACEHOLDER - replace with real targets
+2013-09-01,Government,Germany,Montana,546215.81,418232.22,PLACEHOLDER - replace with real targets
+2013-09-01,Government,Germany,Paseo,16733.85,12707.1,PLACEHOLDER - replace with real targets
+2013-09-01,Government,Mexico,Carretera,35190.33,18766.72,PLACEHOLDER - replace with real targets
+2013-09-01,Government,Mexico,Montana,254228.69,193632.65,PLACEHOLDER - replace with real targets
+2013-09-01,Government,Mexico,Paseo,11533.17,8340.9,PLACEHOLDER - replace with real targets
+2013-09-01,Government,United States of America,Paseo,2634.84,2053.44,PLACEHOLDER - replace with real targets
+2013-09-01,Government,United States of America,VTT,128327.75,99022.87,PLACEHOLDER - replace with real targets
+2013-09-01,Government,United States of America,Velo,15075.33,7915.12,PLACEHOLDER - replace with real targets
+2013-09-01,Midmarket,Canada,Paseo,29527.87,22674.6,PLACEHOLDER - replace with real targets
+2013-09-01,Midmarket,France,Paseo,8169.23,5420.13,PLACEHOLDER - replace with real targets
+2013-09-01,Midmarket,Germany,Velo,7669.99,6039.32,PLACEHOLDER - replace with real targets
+2013-09-01,Midmarket,Mexico,Velo,8018.74,6097.35,PLACEHOLDER - replace with real targets
+2013-09-01,Midmarket,United States of America,Paseo,42683.71,30672.65,PLACEHOLDER - replace with real targets
+2013-09-01,Small Business,Canada,Montana,374909.34,335201.7,PLACEHOLDER - replace with real targets
+2013-09-01,Small Business,France,Montana,97769.26,91664.93,PLACEHOLDER - replace with real targets
+2013-09-01,Small Business,Germany,Paseo,300219.75,264738.36,PLACEHOLDER - replace with real targets
+2013-09-01,Small Business,Mexico,Paseo,229050.4,188875.07,PLACEHOLDER - replace with real targets
+2013-09-01,Small Business,United States of America,Montana,736485.19,635152.69,PLACEHOLDER - replace with real targets
+2013-10-01,Channel Partners,Canada,Carretera,24000.04,6394.3,PLACEHOLDER - replace with real targets
+2013-10-01,Channel Partners,Canada,Paseo,23629.41,6375.79,PLACEHOLDER - replace with real targets
+2013-10-01,Channel Partners,France,Carretera,12720.04,3592.5,PLACEHOLDER - replace with real targets
+2013-10-01,Channel Partners,France,Paseo,11956.06,3389.36,PLACEHOLDER - replace with real targets
+2013-10-01,Channel Partners,Germany,Carretera,9470.96,2362.87,PLACEHOLDER - replace with real targets
+2013-10-01,Channel Partners,Germany,Paseo,8962.82,2228.22,PLACEHOLDER - replace with real targets
+2013-10-01,Channel Partners,Mexico,Carretera,4327.62,1176.24,PLACEHOLDER - replace with real targets
+2013-10-01,Channel Partners,Mexico,Paseo,4200.26,1130.06,PLACEHOLDER - replace with real targets
+2013-10-01,Channel Partners,United States of America,Carretera,3981.07,1130.69,PLACEHOLDER - replace with real targets
+2013-10-01,Channel Partners,United States of America,Paseo,4501.23,1234.08,PLACEHOLDER - replace with real targets
+2013-10-01,Enterprise,Canada,Montana,46279.31,44592.05,PLACEHOLDER - replace with real targets
+2013-10-01,Enterprise,Canada,Velo,41960.4,40987.66,PLACEHOLDER - replace with real targets
+2013-10-01,Enterprise,France,Paseo,79353.02,81553.87,PLACEHOLDER - replace with real targets
+2013-10-01,Enterprise,France,Velo,87261.59,87854.15,PLACEHOLDER - replace with real targets
+2013-10-01,Enterprise,Germany,Paseo,90534.16,88560.18,PLACEHOLDER - replace with real targets
+2013-10-01,Enterprise,Germany,Velo,91964.94,92762.11,PLACEHOLDER - replace with real targets
+2013-10-01,Enterprise,Mexico,Paseo,231695.29,229344.48,PLACEHOLDER - replace with real targets
+2013-10-01,Enterprise,Mexico,Velo,280856.81,280318.94,PLACEHOLDER - replace with real targets
+2013-10-01,Enterprise,United States of America,Montana,85292.34,84705.39,PLACEHOLDER - replace with real targets
+2013-10-01,Enterprise,United States of America,Velo,86086.18,84917.95,PLACEHOLDER - replace with real targets
+2013-10-01,Government,Canada,Amarilla,435819.87,334354.19,PLACEHOLDER - replace with real targets
+2013-10-01,Government,Canada,Carretera,18969.81,14167.09,PLACEHOLDER - replace with real targets
+2013-10-01,Government,Canada,Montana,19474.8,14144.06,PLACEHOLDER - replace with real targets
+2013-10-01,Government,Canada,Paseo,397121.65,307160.55,PLACEHOLDER - replace with real targets
+2013-10-01,Government,Canada,VTT,23949.5,12949.38,PLACEHOLDER - replace with real targets
+2013-10-01,Government,France,Amarilla,720213.63,569308.42,PLACEHOLDER - replace with real targets
+2013-10-01,Government,France,Montana,41970.16,24316.27,PLACEHOLDER - replace with real targets
+2013-10-01,Government,France,Paseo,33548.76,17348.11,PLACEHOLDER - replace with real targets
+2013-10-01,Government,France,Velo,726442.87,589925.67,PLACEHOLDER - replace with real targets
+2013-10-01,Government,Germany,Amarilla,1058187.52,782970.5,PLACEHOLDER - replace with real targets
+2013-10-01,Government,Germany,Montana,61748.9,35178.19,PLACEHOLDER - replace with real targets
+2013-10-01,Government,Germany,Paseo,54014.38,29882.82,PLACEHOLDER - replace with real targets
+2013-10-01,Government,Germany,Velo,969470.24,715718.54,PLACEHOLDER - replace with real targets
+2013-10-01,Government,Mexico,Amarilla,104315.69,86797.02,PLACEHOLDER - replace with real targets
+2013-10-01,Government,Mexico,Montana,39964.21,25417.89,PLACEHOLDER - replace with real targets
+2013-10-01,Government,Mexico,Paseo,28116.41,15795.58,PLACEHOLDER - replace with real targets
+2013-10-01,Government,Mexico,Velo,104803.59,85119.69,PLACEHOLDER - replace with real targets
+2013-10-01,Government,United States of America,Amarilla,259469.72,200273.53,PLACEHOLDER - replace with real targets
+2013-10-01,Government,United States of America,Carretera,16884.24,13926.28,PLACEHOLDER - replace with real targets
+2013-10-01,Government,United States of America,Montana,16123.98,13038.89,PLACEHOLDER - replace with real targets
+2013-10-01,Government,United States of America,Paseo,230934.43,183792.3,PLACEHOLDER - replace with real targets
+2013-10-01,Government,United States of America,VTT,4314.15,2493.12,PLACEHOLDER - replace with real targets
+2013-10-01,Midmarket,Canada,Amarilla,23358.45,17892.29,PLACEHOLDER - replace with real targets
+2013-10-01,Midmarket,Canada,Paseo,22792.46,17556.34,PLACEHOLDER - replace with real targets
+2013-10-01,Midmarket,France,Paseo,31247.77,23030.69,PLACEHOLDER - replace with real targets
+2013-10-01,Midmarket,France,VTT,30408.16,21851.07,PLACEHOLDER - replace with real targets
+2013-10-01,Midmarket,Germany,Paseo,27663.94,18570.47,PLACEHOLDER - replace with real targets
+2013-10-01,Midmarket,Germany,VTT,30432.56,21371.1,PLACEHOLDER - replace with real targets
+2013-10-01,Midmarket,Mexico,Paseo,20059.07,13513.05,PLACEHOLDER - replace with real targets
+2013-10-01,Midmarket,Mexico,VTT,19304.25,13412.3,PLACEHOLDER - replace with real targets
+2013-10-01,Midmarket,United States of America,Amarilla,8711.73,6046.0,PLACEHOLDER - replace with real targets
+2013-10-01,Midmarket,United States of America,Paseo,10178.05,6997.31,PLACEHOLDER - replace with real targets
+2013-10-01,Small Business,Canada,VTT,68767.01,66360.14,PLACEHOLDER - replace with real targets
+2013-10-01,Small Business,Canada,Velo,63759.98,62823.03,PLACEHOLDER - replace with real targets
+2013-10-01,Small Business,France,VTT,344408.34,311577.25,PLACEHOLDER - replace with real targets
+2013-10-01,Small Business,France,Velo,315590.02,275755.43,PLACEHOLDER - replace with real targets
+2013-10-01,Small Business,Germany,Carretera,65880.41,55424.1,PLACEHOLDER - replace with real targets
+2013-10-01,Small Business,Germany,VTT,62102.97,51992.7,PLACEHOLDER - replace with real targets
+2013-10-01,Small Business,Mexico,Carretera,142528.48,119828.52,PLACEHOLDER - replace with real targets
+2013-10-01,Small Business,Mexico,VTT,139728.78,118910.07,PLACEHOLDER - replace with real targets
+2013-10-01,Small Business,United States of America,VTT,638746.66,581788.9,PLACEHOLDER - replace with real targets
+2013-10-01,Small Business,United States of America,Velo,598838.28,548848.67,PLACEHOLDER - replace with real targets
+2013-11-01,Channel Partners,Canada,Paseo,20661.69,6161.41,PLACEHOLDER - replace with real targets
+2013-11-01,Channel Partners,France,Paseo,19067.12,4732.31,PLACEHOLDER - replace with real targets
+2013-11-01,Channel Partners,Germany,Paseo,21531.71,5901.38,PLACEHOLDER - replace with real targets
+2013-11-01,Channel Partners,Mexico,Paseo,33858.75,9217.35,PLACEHOLDER - replace with real targets
+2013-11-01,Channel Partners,United States of America,Paseo,11468.54,2807.0,PLACEHOLDER - replace with real targets
+2013-11-01,Enterprise,Canada,VTT,296226.19,325475.47,PLACEHOLDER - replace with real targets
+2013-11-01,Enterprise,France,Montana,235019.16,242550.27,PLACEHOLDER - replace with real targets
+2013-11-01,Enterprise,Germany,Montana,310067.88,328113.23,PLACEHOLDER - replace with real targets
+2013-11-01,Enterprise,Mexico,Montana,213935.11,203398.45,PLACEHOLDER - replace with real targets
+2013-11-01,Enterprise,United States of America,Montana,200483.5,209849.94,PLACEHOLDER - replace with real targets
+2013-11-01,Government,Canada,Paseo,570747.8,412060.38,PLACEHOLDER - replace with real targets
+2013-11-01,Government,Canada,VTT,47182.42,25887.72,PLACEHOLDER - replace with real targets
+2013-11-01,Government,Canada,Velo,15898.38,11553.38,PLACEHOLDER - replace with real targets
+2013-11-01,Government,France,Carretera,14558.52,10446.68,PLACEHOLDER - replace with real targets
+2013-11-01,Government,France,Paseo,537196.56,465950.57,PLACEHOLDER - replace with real targets
+2013-11-01,Government,France,VTT,46539.19,25709.36,PLACEHOLDER - replace with real targets
+2013-11-01,Government,Germany,Carretera,6884.86,5285.12,PLACEHOLDER - replace with real targets
+2013-11-01,Government,Germany,Paseo,637407.07,499382.64,PLACEHOLDER - replace with real targets
+2013-11-01,Government,Germany,VTT,47378.29,25464.64,PLACEHOLDER - replace with real targets
+2013-11-01,Government,Mexico,Carretera,17904.35,14472.17,PLACEHOLDER - replace with real targets
+2013-11-01,Government,Mexico,Paseo,673627.93,576803.93,PLACEHOLDER - replace with real targets
+2013-11-01,Government,Mexico,VTT,20768.32,11227.89,PLACEHOLDER - replace with real targets
+2013-11-01,Government,United States of America,Carretera,1783.42,1384.08,PLACEHOLDER - replace with real targets
+2013-11-01,Government,United States of America,Paseo,609133.72,524503.06,PLACEHOLDER - replace with real targets
+2013-11-01,Government,United States of America,VTT,24899.38,13434.23,PLACEHOLDER - replace with real targets
+2013-11-01,Midmarket,Canada,Carretera,18748.95,14005.78,PLACEHOLDER - replace with real targets
+2013-11-01,Midmarket,France,Amarilla,4670.53,3164.66,PLACEHOLDER - replace with real targets
+2013-11-01,Midmarket,Germany,Amarilla,11783.88,8883.91,PLACEHOLDER - replace with real targets
+2013-11-01,Midmarket,Mexico,Amarilla,24088.21,18517.9,PLACEHOLDER - replace with real targets
+2013-11-01,Midmarket,United States of America,Amarilla,32260.23,24898.78,PLACEHOLDER - replace with real targets
+2013-11-01,Small Business,Canada,Paseo,358297.06,317556.49,PLACEHOLDER - replace with real targets
+2013-11-01,Small Business,France,Velo,96395.55,88882.36,PLACEHOLDER - replace with real targets
+2013-11-01,Small Business,Germany,Velo,668050.75,651248.52,PLACEHOLDER - replace with real targets
+2013-11-01,Small Business,Mexico,Velo,626153.28,589556.51,PLACEHOLDER - replace with real targets
+2013-11-01,Small Business,United States of America,Velo,723338.66,705497.42,PLACEHOLDER - replace with real targets
+2013-12-01,Channel Partners,Canada,Carretera,10774.74,2746.61,PLACEHOLDER - replace with real targets
+2013-12-01,Channel Partners,France,Amarilla,3218.71,861.88,PLACEHOLDER - replace with real targets
+2013-12-01,Channel Partners,Germany,Amarilla,18882.0,5272.8,PLACEHOLDER - replace with real targets
+2013-12-01,Channel Partners,Mexico,Amarilla,13441.48,3618.93,PLACEHOLDER - replace with real targets
+2013-12-01,Channel Partners,United States of America,Amarilla,23083.36,6516.63,PLACEHOLDER - replace with real targets
+2013-12-01,Enterprise,Canada,Velo,214634.52,224348.43,PLACEHOLDER - replace with real targets
+2013-12-01,Enterprise,France,Carretera,178038.37,192473.43,PLACEHOLDER - replace with real targets
+2013-12-01,Enterprise,Germany,Carretera,93785.16,96976.45,PLACEHOLDER - replace with real targets
+2013-12-01,Enterprise,Mexico,Carretera,302286.47,342266.4,PLACEHOLDER - replace with real targets
+2013-12-01,Enterprise,United States of America,Velo,258459.76,288705.04,PLACEHOLDER - replace with real targets
+2013-12-01,Government,Canada,Amarilla,660182.65,522810.24,PLACEHOLDER - replace with real targets
+2013-12-01,Government,Canada,Montana,10438.73,8239.79,PLACEHOLDER - replace with real targets
+2013-12-01,Government,Canada,Paseo,34020.16,17503.58,PLACEHOLDER - replace with real targets
+2013-12-01,Government,France,Paseo,13410.01,9867.18,PLACEHOLDER - replace with real targets
+2013-12-01,Government,France,VTT,369994.49,323299.33,PLACEHOLDER - replace with real targets
+2013-12-01,Government,France,Velo,19724.38,10177.54,PLACEHOLDER - replace with real targets
+2013-12-01,Government,Germany,Paseo,13630.93,10473.81,PLACEHOLDER - replace with real targets
+2013-12-01,Government,Germany,VTT,521419.34,443076.8,PLACEHOLDER - replace with real targets
+2013-12-01,Government,Germany,Velo,11793.26,6151.77,PLACEHOLDER - replace with real targets
+2013-12-01,Government,Mexico,Paseo,13723.79,10346.06,PLACEHOLDER - replace with real targets
+2013-12-01,Government,Mexico,VTT,607967.49,474484.28,PLACEHOLDER - replace with real targets
+2013-12-01,Government,Mexico,Velo,10800.68,5538.53,PLACEHOLDER - replace with real targets
+2013-12-01,Government,United States of America,Paseo,12511.92,8915.33,PLACEHOLDER - replace with real targets
+2013-12-01,Government,United States of America,VTT,95009.56,73735.71,PLACEHOLDER - replace with real targets
+2013-12-01,Government,United States of America,Velo,25042.89,13771.2,PLACEHOLDER - replace with real targets
+2013-12-01,Midmarket,Canada,Paseo,33515.08,22391.92,PLACEHOLDER - replace with real targets
+2013-12-01,Midmarket,France,Paseo,34332.14,24015.99,PLACEHOLDER - replace with real targets
+2013-12-01,Midmarket,Germany,Paseo,32097.13,22217.77,PLACEHOLDER - replace with real targets
+2013-12-01,Midmarket,Mexico,Paseo,4543.78,3349.43,PLACEHOLDER - replace with real targets
+2013-12-01,Midmarket,United States of America,Paseo,31122.8,21292.11,PLACEHOLDER - replace with real targets
+2013-12-01,Small Business,Canada,VTT,642472.79,562554.02,PLACEHOLDER - replace with real targets
+2013-12-01,Small Business,France,Montana,278342.89,266169.93,PLACEHOLDER - replace with real targets
+2013-12-01,Small Business,Germany,Montana,92382.37,86306.01,PLACEHOLDER - replace with real targets
+2013-12-01,Small Business,Mexico,Montana,303788.19,258776.81,PLACEHOLDER - replace with real targets
+2013-12-01,Small Business,United States of America,VTT,240658.98,219240.08,PLACEHOLDER - replace with real targets
+2014-01-01,Channel Partners,Canada,VTT,38887.35,10285.04,PLACEHOLDER - replace with real targets
+2014-01-01,Channel Partners,France,VTT,17706.38,5085.28,PLACEHOLDER - replace with real targets
+2014-01-01,Channel Partners,Germany,VTT,31992.04,8123.5,PLACEHOLDER - replace with real targets
+2014-01-01,Channel Partners,Mexico,Montana,24803.99,6712.05,PLACEHOLDER - replace with real targets
+2014-01-01,Channel Partners,United States of America,VTT,21436.71,5908.12,PLACEHOLDER - replace with real targets
+2014-01-01,Enterprise,Canada,Amarilla,169849.56,186252.58,PLACEHOLDER - replace with real targets
+2014-01-01,Enterprise,France,Amarilla,257970.4,266266.88,PLACEHOLDER - replace with real targets
+2014-01-01,Enterprise,Germany,Amarilla,323763.77,353959.04,PLACEHOLDER - replace with real targets
+2014-01-01,Enterprise,Mexico,VTT,54900.91,59456.8,PLACEHOLDER - replace with real targets
+2014-01-01,Enterprise,United States of America,Amarilla,64122.87,69458.26,PLACEHOLDER - replace with real targets
+2014-01-01,Government,Canada,Carretera,36195.17,18622.5,PLACEHOLDER - replace with real targets
+2014-01-01,Government,Canada,Montana,733504.09,630522.67,PLACEHOLDER - replace with real targets
+2014-01-01,Government,Canada,Paseo,30271.18,22542.91,PLACEHOLDER - replace with real targets
+2014-01-01,Government,France,Carretera,48540.66,26773.16,PLACEHOLDER - replace with real targets
+2014-01-01,Government,France,Montana,503815.45,400958.38,PLACEHOLDER - replace with real targets
+2014-01-01,Government,France,Paseo,27462.59,19838.33,PLACEHOLDER - replace with real targets
+2014-01-01,Government,Germany,Carretera,25252.84,12556.69,PLACEHOLDER - replace with real targets
+2014-01-01,Government,Germany,Montana,254186.11,206994.41,PLACEHOLDER - replace with real targets
+2014-01-01,Government,Germany,Paseo,9477.79,7292.76,PLACEHOLDER - replace with real targets
+2014-01-01,Government,Mexico,Amarilla,45377.24,25332.24,PLACEHOLDER - replace with real targets
+2014-01-01,Government,Mexico,Paseo,694889.99,573471.38,PLACEHOLDER - replace with real targets
+2014-01-01,Government,Mexico,Velo,11070.01,7740.8,PLACEHOLDER - replace with real targets
+2014-01-01,Government,United States of America,Carretera,19811.29,10829.75,PLACEHOLDER - replace with real targets
+2014-01-01,Government,United States of America,Montana,330534.91,276784.94,PLACEHOLDER - replace with real targets
+2014-01-01,Government,United States of America,Paseo,8215.85,6623.76,PLACEHOLDER - replace with real targets
+2014-01-01,Midmarket,Canada,Velo,4662.27,3567.55,PLACEHOLDER - replace with real targets
+2014-01-01,Midmarket,France,Velo,56312.96,44219.91,PLACEHOLDER - replace with real targets
+2014-01-01,Midmarket,Germany,Velo,8428.49,6135.5,PLACEHOLDER - replace with real targets
+2014-01-01,Midmarket,Mexico,Velo,37631.01,26359.88,PLACEHOLDER - replace with real targets
+2014-01-01,Midmarket,United States of America,Velo,8097.39,5761.99,PLACEHOLDER - replace with real targets
+2014-01-01,Small Business,Canada,Paseo,254044.69,243269.66,PLACEHOLDER - replace with real targets
+2014-01-01,Small Business,France,Paseo,656825.66,560188.3,PLACEHOLDER - replace with real targets
+2014-01-01,Small Business,Germany,Paseo,201038.77,192762.51,PLACEHOLDER - replace with real targets
+2014-01-01,Small Business,Mexico,Paseo,746865.32,693861.81,PLACEHOLDER - replace with real targets
+2014-01-01,Small Business,United States of America,Paseo,1027162.75,986181.45,PLACEHOLDER - replace with real targets
+2014-02-01,Channel Partners,Canada,Carretera,20690.84,5910.71,PLACEHOLDER - replace with real targets
+2014-02-01,Channel Partners,France,Carretera,19443.94,5138.3,PLACEHOLDER - replace with real targets
+2014-02-01,Channel Partners,Germany,Carretera,11238.26,2887.28,PLACEHOLDER - replace with real targets
+2014-02-01,Channel Partners,Mexico,Carretera,7586.91,2088.93,PLACEHOLDER - replace with real targets
+2014-02-01,Channel Partners,United States of America,Carretera,20122.61,5192.93,PLACEHOLDER - replace with real targets
+2014-02-01,Enterprise,Canada,Velo,116629.5,121241.38,PLACEHOLDER - replace with real targets
+2014-02-01,Enterprise,France,Velo,205033.58,192106.63,PLACEHOLDER - replace with real targets
+2014-02-01,Enterprise,Germany,Velo,95976.84,95266.94,PLACEHOLDER - replace with real targets
+2014-02-01,Enterprise,Mexico,Velo,177206.35,200702.96,PLACEHOLDER - replace with real targets
+2014-02-01,Enterprise,United States of America,Velo,330014.53,327392.98,PLACEHOLDER - replace with real targets
+2014-02-01,Government,Canada,Amarilla,654758.81,555975.25,PLACEHOLDER - replace with real targets
+2014-02-01,Government,Canada,Montana,3372.11,2598.8,PLACEHOLDER - replace with real targets
+2014-02-01,Government,Canada,Paseo,6141.91,3111.37,PLACEHOLDER - replace with real targets
+2014-02-01,Government,France,Amarilla,1017705.3,773590.1,PLACEHOLDER - replace with real targets
+2014-02-01,Government,France,Montana,1607.68,1326.84,PLACEHOLDER - replace with real targets
+2014-02-01,Government,France,Paseo,22521.47,11724.77,PLACEHOLDER - replace with real targets
+2014-02-01,Government,Germany,Amarilla,494936.31,389542.95,PLACEHOLDER - replace with real targets
+2014-02-01,Government,Germany,Montana,12968.02,9595.75,PLACEHOLDER - replace with real targets
+2014-02-01,Government,Germany,Paseo,44868.21,25645.75,PLACEHOLDER - replace with real targets
+2014-02-01,Government,Mexico,Amarilla,624923.11,486524.38,PLACEHOLDER - replace with real targets
+2014-02-01,Government,Mexico,Montana,8457.76,7293.02,PLACEHOLDER - replace with real targets
+2014-02-01,Government,Mexico,Paseo,4961.01,2878.71,PLACEHOLDER - replace with real targets
+2014-02-01,Government,United States of America,Amarilla,78897.81,65390.19,PLACEHOLDER - replace with real targets
+2014-02-01,Government,United States of America,Montana,8710.75,7098.99,PLACEHOLDER - replace with real targets
+2014-02-01,Government,United States of America,Paseo,40713.16,23249.71,PLACEHOLDER - replace with real targets
+2014-02-01,Midmarket,Canada,Paseo,35196.27,23413.1,PLACEHOLDER - replace with real targets
+2014-02-01,Midmarket,France,Paseo,35191.91,23218.89,PLACEHOLDER - replace with real targets
+2014-02-01,Midmarket,Germany,Paseo,3247.0,2544.93,PLACEHOLDER - replace with real targets
+2014-02-01,Midmarket,Mexico,Paseo,13348.89,8813.55,PLACEHOLDER - replace with real targets
+2014-02-01,Midmarket,United States of America,Paseo,22046.45,15251.3,PLACEHOLDER - replace with real targets
+2014-02-01,Small Business,Canada,VTT,667470.96,547668.72,PLACEHOLDER - replace with real targets
+2014-02-01,Small Business,France,VTT,273728.34,239373.83,PLACEHOLDER - replace with real targets
+2014-02-01,Small Business,Germany,VTT,801347.3,744996.35,PLACEHOLDER - replace with real targets
+2014-02-01,Small Business,Mexico,VTT,822396.88,753762.23,PLACEHOLDER - replace with real targets
+2014-02-01,Small Business,United States of America,VTT,821125.17,696042.41,PLACEHOLDER - replace with real targets
+2014-03-01,Channel Partners,Canada,Velo,7053.12,1882.35,PLACEHOLDER - replace with real targets
+2014-03-01,Channel Partners,France,Velo,18994.03,5119.76,PLACEHOLDER - replace with real targets
+2014-03-01,Channel Partners,Germany,Velo,23499.44,5882.62,PLACEHOLDER - replace with real targets
+2014-03-01,Channel Partners,Mexico,Velo,5503.22,1615.53,PLACEHOLDER - replace with real targets
+2014-03-01,Channel Partners,United States of America,Velo,18079.04,4640.13,PLACEHOLDER - replace with real targets
+2014-03-01,Enterprise,Canada,Paseo,201295.51,193783.65,PLACEHOLDER - replace with real targets
+2014-03-01,Enterprise,France,Paseo,285310.24,287993.32,PLACEHOLDER - replace with real targets
+2014-03-01,Enterprise,Germany,Paseo,97827.34,100523.45,PLACEHOLDER - replace with real targets
+2014-03-01,Enterprise,Mexico,Paseo,139416.65,146809.54,PLACEHOLDER - replace with real targets
+2014-03-01,Enterprise,United States of America,Paseo,364092.15,367825.51,PLACEHOLDER - replace with real targets
+2014-03-01,Government,Canada,Carretera,275156.2,229456.6,PLACEHOLDER - replace with real targets
+2014-03-01,Government,Canada,Paseo,40500.57,23197.08,PLACEHOLDER - replace with real targets
+2014-03-01,Government,Canada,VTT,9025.72,6431.88,PLACEHOLDER - replace with real targets
+2014-03-01,Government,France,Carretera,564929.58,490034.09,PLACEHOLDER - replace with real targets
+2014-03-01,Government,France,Paseo,38274.09,21743.99,PLACEHOLDER - replace with real targets
+2014-03-01,Government,France,VTT,9082.94,7550.18,PLACEHOLDER - replace with real targets
+2014-03-01,Government,Germany,Carretera,231777.6,199082.65,PLACEHOLDER - replace with real targets
+2014-03-01,Government,Germany,Paseo,18441.82,11162.1,PLACEHOLDER - replace with real targets
+2014-03-01,Government,Germany,VTT,1930.2,1430.49,PLACEHOLDER - replace with real targets
+2014-03-01,Government,Mexico,Carretera,451119.29,329805.86,PLACEHOLDER - replace with real targets
+2014-03-01,Government,Mexico,Paseo,18079.63,9936.35,PLACEHOLDER - replace with real targets
+2014-03-01,Government,Mexico,VTT,15658.1,12852.49,PLACEHOLDER - replace with real targets
+2014-03-01,Government,United States of America,Carretera,586196.67,469723.11,PLACEHOLDER - replace with real targets
+2014-03-01,Government,United States of America,Paseo,16204.81,8688.44,PLACEHOLDER - replace with real targets
+2014-03-01,Government,United States of America,VTT,10603.68,8686.74,PLACEHOLDER - replace with real targets
+2014-03-01,Midmarket,Canada,Montana,27035.46,18906.15,PLACEHOLDER - replace with real targets
+2014-03-01,Midmarket,France,Montana,31563.88,22930.52,PLACEHOLDER - replace with real targets
+2014-03-01,Midmarket,Germany,Montana,15210.77,9936.88,PLACEHOLDER - replace with real targets
+2014-03-01,Midmarket,Mexico,Montana,30238.71,20061.31,PLACEHOLDER - replace with real targets
+2014-03-01,Midmarket,United States of America,Montana,8474.68,6289.36,PLACEHOLDER - replace with real targets
+2014-03-01,Small Business,Canada,Amarilla,210057.95,207842.57,PLACEHOLDER - replace with real targets
+2014-03-01,Small Business,France,Amarilla,572883.28,564488.67,PLACEHOLDER - replace with real targets
+2014-03-01,Small Business,Germany,Amarilla,67394.96,58117.14,PLACEHOLDER - replace with real targets
+2014-03-01,Small Business,Mexico,Amarilla,289154.2,242870.34,PLACEHOLDER - replace with real targets
+2014-03-01,Small Business,United States of America,Amarilla,745007.88,684493.35,PLACEHOLDER - replace with real targets
+2014-04-01,Channel Partners,Canada,Amarilla,33945.95,9375.6,PLACEHOLDER - replace with real targets
+2014-04-01,Channel Partners,France,VTT,19826.06,5412.73,PLACEHOLDER - replace with real targets
+2014-04-01,Channel Partners,Germany,VTT,35533.06,9028.43,PLACEHOLDER - replace with real targets
+2014-04-01,Channel Partners,Mexico,VTT,21732.89,5502.73,PLACEHOLDER - replace with real targets
+2014-04-01,Channel Partners,United States of America,Amarilla,22412.27,5751.5,PLACEHOLDER - replace with real targets
+2014-04-01,Enterprise,Canada,Carretera,91055.06,87166.61,PLACEHOLDER - replace with real targets
+2014-04-01,Enterprise,France,Carretera,560832.18,568242.47,PLACEHOLDER - replace with real targets
+2014-04-01,Enterprise,Germany,Amarilla,571885.5,535846.87,PLACEHOLDER - replace with real targets
+2014-04-01,Enterprise,Mexico,Amarilla,114759.14,113137.86,PLACEHOLDER - replace with real targets
+2014-04-01,Enterprise,United States of America,Carretera,357989.02,389793.23,PLACEHOLDER - replace with real targets
+2014-04-01,Government,Canada,Paseo,4030.05,3321.47,PLACEHOLDER - replace with real targets
+2014-04-01,Government,Canada,VTT,307259.33,229359.7,PLACEHOLDER - replace with real targets
+2014-04-01,Government,Canada,Velo,75976.75,39045.45,PLACEHOLDER - replace with real targets
+2014-04-01,Government,France,Paseo,15457.34,12215.96,PLACEHOLDER - replace with real targets
+2014-04-01,Government,France,VTT,164977.07,134891.72,PLACEHOLDER - replace with real targets
+2014-04-01,Government,France,Velo,74186.54,38257.78,PLACEHOLDER - replace with real targets
+2014-04-01,Government,Germany,Carretera,50337.33,26530.23,PLACEHOLDER - replace with real targets
+2014-04-01,Government,Germany,Montana,326397.51,279219.98,PLACEHOLDER - replace with real targets
+2014-04-01,Government,Germany,Paseo,8756.84,6811.37,PLACEHOLDER - replace with real targets
+2014-04-01,Government,Mexico,Carretera,39588.94,22669.37,PLACEHOLDER - replace with real targets
+2014-04-01,Government,Mexico,Montana,355294.6,276480.57,PLACEHOLDER - replace with real targets
+2014-04-01,Government,Mexico,Paseo,13632.05,11222.67,PLACEHOLDER - replace with real targets
+2014-04-01,Government,United States of America,Paseo,33700.19,24956.65,PLACEHOLDER - replace with real targets
+2014-04-01,Government,United States of America,VTT,472050.31,394317.81,PLACEHOLDER - replace with real targets
+2014-04-01,Government,United States of America,Velo,11622.88,6869.94,PLACEHOLDER - replace with real targets
+2014-04-01,Midmarket,Canada,Paseo,22070.16,17328.27,PLACEHOLDER - replace with real targets
+2014-04-01,Midmarket,France,Paseo,57188.9,40536.65,PLACEHOLDER - replace with real targets
+2014-04-01,Midmarket,Germany,Velo,7120.44,5283.81,PLACEHOLDER - replace with real targets
+2014-04-01,Midmarket,Mexico,Velo,38274.17,28101.21,PLACEHOLDER - replace with real targets
+2014-04-01,Midmarket,United States of America,Paseo,45764.01,33395.12,PLACEHOLDER - replace with real targets
+2014-04-01,Small Business,Canada,Montana,1047068.48,937668.32,PLACEHOLDER - replace with real targets
+2014-04-01,Small Business,France,Montana,469669.76,434773.58,PLACEHOLDER - replace with real targets
+2014-04-01,Small Business,Germany,Paseo,442335.91,394391.23,PLACEHOLDER - replace with real targets
+2014-04-01,Small Business,Mexico,Paseo,453905.95,397733.83,PLACEHOLDER - replace with real targets
+2014-04-01,Small Business,United States of America,Montana,664549.92,574596.45,PLACEHOLDER - replace with real targets
+2014-05-01,Channel Partners,Canada,VTT,23017.01,6406.93,PLACEHOLDER - replace with real targets
+2014-05-01,Channel Partners,France,VTT,9417.16,2460.39,PLACEHOLDER - replace with real targets
+2014-05-01,Channel Partners,Germany,VTT,8778.8,2369.46,PLACEHOLDER - replace with real targets
+2014-05-01,Channel Partners,Mexico,Montana,27950.96,7823.02,PLACEHOLDER - replace with real targets
+2014-05-01,Channel Partners,United States of America,VTT,18053.76,5160.21,PLACEHOLDER - replace with real targets
+2014-05-01,Enterprise,Canada,Amarilla,178957.41,180506.78,PLACEHOLDER - replace with real targets
+2014-05-01,Enterprise,France,Amarilla,154352.11,170656.28,PLACEHOLDER - replace with real targets
+2014-05-01,Enterprise,Germany,Amarilla,269869.73,261531.39,PLACEHOLDER - replace with real targets
+2014-05-01,Enterprise,Mexico,VTT,36774.25,39480.36,PLACEHOLDER - replace with real targets
+2014-05-01,Enterprise,United States of America,Amarilla,296885.65,330711.57,PLACEHOLDER - replace with real targets
+2014-05-01,Government,Canada,Carretera,16840.07,8628.6,PLACEHOLDER - replace with real targets
+2014-05-01,Government,Canada,Montana,57265.27,49559.65,PLACEHOLDER - replace with real targets
+2014-05-01,Government,Canada,Paseo,1833.37,1396.72,PLACEHOLDER - replace with real targets
+2014-05-01,Government,France,Carretera,32664.43,17695.8,PLACEHOLDER - replace with real targets
+2014-05-01,Government,France,Montana,528189.96,439410.27,PLACEHOLDER - replace with real targets
+2014-05-01,Government,France,Paseo,6843.87,5009.44,PLACEHOLDER - replace with real targets
+2014-05-01,Government,Germany,Carretera,12169.22,6673.85,PLACEHOLDER - replace with real targets
+2014-05-01,Government,Germany,Montana,520522.61,402787.81,PLACEHOLDER - replace with real targets
+2014-05-01,Government,Germany,Paseo,7310.04,5818.75,PLACEHOLDER - replace with real targets
+2014-05-01,Government,Mexico,Amarilla,39383.23,21671.35,PLACEHOLDER - replace with real targets
+2014-05-01,Government,Mexico,Paseo,854833.49,726914.96,PLACEHOLDER - replace with real targets
+2014-05-01,Government,Mexico,Velo,2588.69,1850.08,PLACEHOLDER - replace with real targets
+2014-05-01,Government,United States of America,Carretera,28455.36,16836.1,PLACEHOLDER - replace with real targets
+2014-05-01,Government,United States of America,Montana,769669.08,639959.69,PLACEHOLDER - replace with real targets
+2014-05-01,Government,United States of America,Paseo,14369.31,10966.6,PLACEHOLDER - replace with real targets
+2014-05-01,Midmarket,Canada,Velo,18427.96,13442.74,PLACEHOLDER - replace with real targets
+2014-05-01,Midmarket,France,Velo,39150.84,30175.85,PLACEHOLDER - replace with real targets
+2014-05-01,Midmarket,Germany,Velo,19668.21,14303.76,PLACEHOLDER - replace with real targets
+2014-05-01,Midmarket,Mexico,Velo,3436.05,2507.89,PLACEHOLDER - replace with real targets
+2014-05-01,Midmarket,United States of America,Velo,9628.61,7191.79,PLACEHOLDER - replace with real targets
+2014-05-01,Small Business,Canada,Paseo,500581.89,435155.71,PLACEHOLDER - replace with real targets
+2014-05-01,Small Business,France,Paseo,242977.93,212730.09,PLACEHOLDER - replace with real targets
+2014-05-01,Small Business,Germany,Paseo,561185.13,470924.89,PLACEHOLDER - replace with real targets
+2014-05-01,Small Business,Mexico,Paseo,145683.88,131348.02,PLACEHOLDER - replace with real targets
+2014-05-01,Small Business,United States of America,Paseo,932936.55,807812.69,PLACEHOLDER - replace with real targets
+2014-06-01,Channel Partners,Canada,Montana,32397.96,7919.21,PLACEHOLDER - replace with real targets
+2014-06-01,Channel Partners,Canada,Paseo,30895.37,7562.72,PLACEHOLDER - replace with real targets
+2014-06-01,Channel Partners,France,Montana,23628.55,6138.17,PLACEHOLDER - replace with real targets
+2014-06-01,Channel Partners,France,Paseo,23694.89,6067.7,PLACEHOLDER - replace with real targets
+2014-06-01,Channel Partners,Germany,Montana,20524.64,5261.04,PLACEHOLDER - replace with real targets
+2014-06-01,Channel Partners,Germany,Velo,17442.65,4313.35,PLACEHOLDER - replace with real targets
+2014-06-01,Channel Partners,Mexico,Montana,6442.08,1876.29,PLACEHOLDER - replace with real targets
+2014-06-01,Channel Partners,Mexico,Velo,5692.91,1632.08,PLACEHOLDER - replace with real targets
+2014-06-01,Channel Partners,United States of America,Montana,13804.34,3555.31,PLACEHOLDER - replace with real targets
+2014-06-01,Channel Partners,United States of America,Paseo,12370.43,3174.6,PLACEHOLDER - replace with real targets
+2014-06-01,Enterprise,Canada,Paseo,174834.77,192606.09,PLACEHOLDER - replace with real targets
+2014-06-01,Enterprise,Canada,VTT,175143.81,198480.92,PLACEHOLDER - replace with real targets
+2014-06-01,Enterprise,France,Paseo,96596.19,92785.06,PLACEHOLDER - replace with real targets
+2014-06-01,Enterprise,France,VTT,97920.24,93114.12,PLACEHOLDER - replace with real targets
+2014-06-01,Enterprise,Germany,Paseo,202420.37,202474.25,PLACEHOLDER - replace with real targets
+2014-06-01,Enterprise,Germany,VTT,204034.09,206122.82,PLACEHOLDER - replace with real targets
+2014-06-01,Enterprise,Mexico,Paseo,80942.28,77103.19,PLACEHOLDER - replace with real targets
+2014-06-01,Enterprise,Mexico,VTT,83033.37,81093.0,PLACEHOLDER - replace with real targets
+2014-06-01,Enterprise,United States of America,Paseo,99277.46,98536.12,PLACEHOLDER - replace with real targets
+2014-06-01,Enterprise,United States of America,VTT,81755.58,80465.49,PLACEHOLDER - replace with real targets
+2014-06-01,Government,Canada,Amarilla,18539.91,11924.67,PLACEHOLDER - replace with real targets
+2014-06-01,Government,Canada,Montana,11738.16,6391.46,PLACEHOLDER - replace with real targets
+2014-06-01,Government,Canada,Paseo,831808.46,717065.15,PLACEHOLDER - replace with real targets
+2014-06-01,Government,Canada,Velo,793033.1,668499.11,PLACEHOLDER - replace with real targets
+2014-06-01,Government,France,Amarilla,48204.72,27295.76,PLACEHOLDER - replace with real targets
+2014-06-01,Government,France,Montana,39540.81,19611.85,PLACEHOLDER - replace with real targets
+2014-06-01,Government,France,Paseo,472532.6,378774.04,PLACEHOLDER - replace with real targets
+2014-06-01,Government,France,Velo,547180.69,430152.06,PLACEHOLDER - replace with real targets
+2014-06-01,Government,Germany,Amarilla,26718.06,14574.54,PLACEHOLDER - replace with real targets
+2014-06-01,Government,Germany,Paseo,356459.49,263492.63,PLACEHOLDER - replace with real targets
+2014-06-01,Government,Germany,VTT,14565.96,11315.04,PLACEHOLDER - replace with real targets
+2014-06-01,Government,Germany,Velo,350805.61,267457.92,PLACEHOLDER - replace with real targets
+2014-06-01,Government,Mexico,Amarilla,17339.22,9480.91,PLACEHOLDER - replace with real targets
+2014-06-01,Government,Mexico,Carretera,249820.23,212748.14,PLACEHOLDER - replace with real targets
+2014-06-01,Government,Mexico,Paseo,322320.34,263423.09,PLACEHOLDER - replace with real targets
+2014-06-01,Government,Mexico,VTT,9709.94,7337.72,PLACEHOLDER - replace with real targets
+2014-06-01,Government,Mexico,Velo,9580.82,7254.07,PLACEHOLDER - replace with real targets
+2014-06-01,Government,United States of America,Amarilla,44642.19,28214.91,PLACEHOLDER - replace with real targets
+2014-06-01,Government,United States of America,Montana,23888.81,12665.01,PLACEHOLDER - replace with real targets
+2014-06-01,Government,United States of America,Paseo,221116.99,174641.09,PLACEHOLDER - replace with real targets
+2014-06-01,Government,United States of America,Velo,233611.06,184265.77,PLACEHOLDER - replace with real targets
+2014-06-01,Midmarket,Canada,Carretera,39901.85,28575.8,PLACEHOLDER - replace with real targets
+2014-06-01,Midmarket,Canada,VTT,38910.47,26800.93,PLACEHOLDER - replace with real targets
+2014-06-01,Midmarket,France,Carretera,36485.58,24070.58,PLACEHOLDER - replace with real targets
+2014-06-01,Midmarket,France,VTT,34377.41,22502.74,PLACEHOLDER - replace with real targets
+2014-06-01,Midmarket,Germany,Carretera,14762.38,10005.83,PLACEHOLDER - replace with real targets
+2014-06-01,Midmarket,Germany,VTT,12100.35,8241.45,PLACEHOLDER - replace with real targets
+2014-06-01,Midmarket,Mexico,Carretera,40166.95,26370.96,PLACEHOLDER - replace with real targets
+2014-06-01,Midmarket,Mexico,Montana,38268.86,25769.51,PLACEHOLDER - replace with real targets
+2014-06-01,Midmarket,United States of America,Carretera,30459.66,22821.68,PLACEHOLDER - replace with real targets
+2014-06-01,Midmarket,United States of America,VTT,34208.93,25860.09,PLACEHOLDER - replace with real targets
+2014-06-01,Small Business,Canada,Carretera,312001.18,279520.85,PLACEHOLDER - replace with real targets
+2014-06-01,Small Business,Canada,Paseo,263704.4,238350.93,PLACEHOLDER - replace with real targets
+2014-06-01,Small Business,France,Carretera,123621.63,111933.42,PLACEHOLDER - replace with real targets
+2014-06-01,Small Business,France,Paseo,134753.36,123719.48,PLACEHOLDER - replace with real targets
+2014-06-01,Small Business,Germany,Carretera,190651.73,160866.71,PLACEHOLDER - replace with real targets
+2014-06-01,Small Business,Germany,Paseo,198504.34,170966.94,PLACEHOLDER - replace with real targets
+2014-06-01,Small Business,Mexico,Amarilla,669560.06,613814.01,PLACEHOLDER - replace with real targets
+2014-06-01,Small Business,Mexico,Paseo,646683.99,601682.84,PLACEHOLDER - replace with real targets
+2014-06-01,Small Business,United States of America,Carretera,310798.83,274430.91,PLACEHOLDER - replace with real targets
+2014-06-01,Small Business,United States of America,Paseo,301502.35,260589.65,PLACEHOLDER - replace with real targets
+2014-07-01,Channel Partners,Canada,Paseo,38979.17,11031.64,PLACEHOLDER - replace with real targets
+2014-07-01,Channel Partners,France,Paseo,28994.43,8056.78,PLACEHOLDER - replace with real targets
+2014-07-01,Channel Partners,Germany,Paseo,4804.8,1235.52,PLACEHOLDER - replace with real targets
+2014-07-01,Channel Partners,Mexico,Paseo,5652.08,1614.38,PLACEHOLDER - replace with real targets
+2014-07-01,Channel Partners,United States of America,Paseo,17229.89,4490.1,PLACEHOLDER - replace with real targets
+2014-07-01,Enterprise,Canada,Montana,301714.84,281360.52,PLACEHOLDER - replace with real targets
+2014-07-01,Enterprise,France,Paseo,401510.16,399102.58,PLACEHOLDER - replace with real targets
+2014-07-01,Enterprise,Germany,Paseo,424625.46,448188.15,PLACEHOLDER - replace with real targets
+2014-07-01,Enterprise,Mexico,Paseo,233724.48,228140.85,PLACEHOLDER - replace with real targets
+2014-07-01,Enterprise,United States of America,Montana,388370.31,391138.42,PLACEHOLDER - replace with real targets
+2014-07-01,Government,Canada,Carretera,5714.15,4602.52,PLACEHOLDER - replace with real targets
+2014-07-01,Government,Canada,Paseo,581448.1,495625.53,PLACEHOLDER - replace with real targets
+2014-07-01,Government,Canada,VTT,13798.3,8030.07,PLACEHOLDER - replace with real targets
+2014-07-01,Government,France,Amarilla,19270.72,15683.63,PLACEHOLDER - replace with real targets
+2014-07-01,Government,France,Montana,29043.96,14659.71,PLACEHOLDER - replace with real targets
+2014-07-01,Government,France,Velo,186705.73,155328.71,PLACEHOLDER - replace with real targets
+2014-07-01,Government,Germany,Amarilla,12965.12,9168.63,PLACEHOLDER - replace with real targets
+2014-07-01,Government,Germany,Montana,12313.1,6589.2,PLACEHOLDER - replace with real targets
+2014-07-01,Government,Germany,Velo,369938.87,309468.3,PLACEHOLDER - replace with real targets
+2014-07-01,Government,Mexico,Amarilla,9863.5,7604.78,PLACEHOLDER - replace with real targets
+2014-07-01,Government,Mexico,Montana,35015.02,20538.11,PLACEHOLDER - replace with real targets
+2014-07-01,Government,Mexico,Velo,440582.83,382591.82,PLACEHOLDER - replace with real targets
+2014-07-01,Government,United States of America,Carretera,18794.07,13759.26,PLACEHOLDER - replace with real targets
+2014-07-01,Government,United States of America,Paseo,1086463.3,854066.24,PLACEHOLDER - replace with real targets
+2014-07-01,Government,United States of America,VTT,8705.11,4805.58,PLACEHOLDER - replace with real targets
+2014-07-01,Midmarket,Canada,Amarilla,19891.27,14555.4,PLACEHOLDER - replace with real targets
+2014-07-01,Midmarket,France,VTT,54837.56,41435.05,PLACEHOLDER - replace with real targets
+2014-07-01,Midmarket,Germany,VTT,6917.05,5340.58,PLACEHOLDER - replace with real targets
+2014-07-01,Midmarket,Mexico,VTT,9218.63,6887.95,PLACEHOLDER - replace with real targets
+2014-07-01,Midmarket,United States of America,Amarilla,44744.3,33092.66,PLACEHOLDER - replace with real targets
+2014-07-01,Small Business,Canada,Velo,1119630.52,1010403.5,PLACEHOLDER - replace with real targets
+2014-07-01,Small Business,France,Velo,411777.95,370879.72,PLACEHOLDER - replace with real targets
+2014-07-01,Small Business,Germany,Carretera,696819.35,648928.64,PLACEHOLDER - replace with real targets
+2014-07-01,Small Business,Mexico,Carretera,188054.99,179149.97,PLACEHOLDER - replace with real targets
+2014-07-01,Small Business,United States of America,Velo,635370.17,627343.92,PLACEHOLDER - replace with real targets
+2014-08-01,Channel Partners,Canada,Carretera,22262.69,6114.06,PLACEHOLDER - replace with real targets
+2014-08-01,Channel Partners,France,Amarilla,26338.98,7504.02,PLACEHOLDER - replace with real targets
+2014-08-01,Channel Partners,Germany,Amarilla,30141.88,8125.33,PLACEHOLDER - replace with real targets
+2014-08-01,Channel Partners,Mexico,Amarilla,11742.83,3059.84,PLACEHOLDER - replace with real targets
+2014-08-01,Channel Partners,United States of America,Amarilla,27138.69,6905.78,PLACEHOLDER - replace with real targets
+2014-08-01,Enterprise,Canada,Velo,105806.57,104688.27,PLACEHOLDER - replace with real targets
+2014-08-01,Enterprise,France,Carretera,117874.7,130240.14,PLACEHOLDER - replace with real targets
+2014-08-01,Enterprise,Germany,Carretera,308804.31,354507.98,PLACEHOLDER - replace with real targets
+2014-08-01,Enterprise,Mexico,Carretera,197510.62,201345.89,PLACEHOLDER - replace with real targets
+2014-08-01,Enterprise,United States of America,Velo,362064.94,345289.6,PLACEHOLDER - replace with real targets
+2014-08-01,Government,Canada,Amarilla,163915.92,132009.4,PLACEHOLDER - replace with real targets
+2014-08-01,Government,Canada,Montana,13035.9,9231.94,PLACEHOLDER - replace with real targets
+2014-08-01,Government,Canada,Paseo,37932.74,20868.08,PLACEHOLDER - replace with real targets
+2014-08-01,Government,France,Paseo,17932.36,14654.59,PLACEHOLDER - replace with real targets
+2014-08-01,Government,France,VTT,128852.76,104789.64,PLACEHOLDER - replace with real targets
+2014-08-01,Government,France,Velo,27647.44,14929.24,PLACEHOLDER - replace with real targets
+2014-08-01,Government,Germany,Paseo,9282.72,7415.0,PLACEHOLDER - replace with real targets
+2014-08-01,Government,Germany,VTT,125563.34,98768.58,PLACEHOLDER - replace with real targets
+2014-08-01,Government,Germany,Velo,20986.85,10920.75,PLACEHOLDER - replace with real targets
+2014-08-01,Government,Mexico,Paseo,6119.53,4447.34,PLACEHOLDER - replace with real targets
+2014-08-01,Government,Mexico,VTT,595466.24,449751.28,PLACEHOLDER - replace with real targets
+2014-08-01,Government,Mexico,Velo,11698.24,6434.6,PLACEHOLDER - replace with real targets
+2014-08-01,Government,United States of America,Paseo,4442.2,3482.74,PLACEHOLDER - replace with real targets
+2014-08-01,Government,United States of America,VTT,808898.38,652112.76,PLACEHOLDER - replace with real targets
+2014-08-01,Government,United States of America,Velo,59567.92,31977.06,PLACEHOLDER - replace with real targets
+2014-08-01,Midmarket,Canada,Paseo,31071.66,23896.7,PLACEHOLDER - replace with real targets
+2014-08-01,Midmarket,France,Paseo,29857.73,21305.15,PLACEHOLDER - replace with real targets
+2014-08-01,Midmarket,Germany,Paseo,25754.64,18322.89,PLACEHOLDER - replace with real targets
+2014-08-01,Midmarket,Mexico,Paseo,27435.04,20551.53,PLACEHOLDER - replace with real targets
+2014-08-01,Midmarket,United States of America,Paseo,34268.96,24575.7,PLACEHOLDER - replace with real targets
+2014-08-01,Small Business,Canada,VTT,499321.64,432900.37,PLACEHOLDER - replace with real targets
+2014-08-01,Small Business,France,Montana,431976.23,402834.47,PLACEHOLDER - replace with real targets
+2014-08-01,Small Business,Germany,Montana,523060.99,467651.63,PLACEHOLDER - replace with real targets
+2014-08-01,Small Business,Mexico,Montana,285618.26,238250.27,PLACEHOLDER - replace with real targets
+2014-08-01,Small Business,United States of America,VTT,595666.17,563176.94,PLACEHOLDER - replace with real targets
+2014-09-01,Channel Partners,Canada,Carretera,15659.08,4008.37,PLACEHOLDER - replace with real targets
+2014-09-01,Channel Partners,France,Carretera,30041.4,7803.18,PLACEHOLDER - replace with real targets
+2014-09-01,Channel Partners,Germany,Carretera,16444.91,4468.59,PLACEHOLDER - replace with real targets
+2014-09-01,Channel Partners,Mexico,Carretera,6229.67,1652.97,PLACEHOLDER - replace with real targets
+2014-09-01,Channel Partners,United States of America,Carretera,23266.76,5969.52,PLACEHOLDER - replace with real targets
+2014-09-01,Enterprise,Canada,Velo,66580.19,68347.98,PLACEHOLDER - replace with real targets
+2014-09-01,Enterprise,France,Velo,68952.78,78681.0,PLACEHOLDER - replace with real targets
+2014-09-01,Enterprise,Germany,Velo,237302.44,242801.79,PLACEHOLDER - replace with real targets
+2014-09-01,Enterprise,Mexico,Velo,223747.06,240112.04,PLACEHOLDER - replace with real targets
+2014-09-01,Enterprise,United States of America,Velo,183355.29,199476.32,PLACEHOLDER - replace with real targets
+2014-09-01,Government,Canada,Amarilla,212925.98,179135.78,PLACEHOLDER - replace with real targets
+2014-09-01,Government,Canada,Montana,2075.68,1715.37,PLACEHOLDER - replace with real targets
+2014-09-01,Government,Canada,Paseo,39040.95,20116.11,PLACEHOLDER - replace with real targets
+2014-09-01,Government,France,Amarilla,930326.31,754211.98,PLACEHOLDER - replace with real targets
+2014-09-01,Government,France,Montana,3450.5,2586.81,PLACEHOLDER - replace with real targets
+2014-09-01,Government,France,Paseo,29047.5,15608.74,PLACEHOLDER - replace with real targets
+2014-09-01,Government,Germany,Amarilla,650866.43,515523.57,PLACEHOLDER - replace with real targets
+2014-09-01,Government,Germany,Montana,15750.27,11009.83,PLACEHOLDER - replace with real targets
+2014-09-01,Government,Germany,Paseo,36849.16,20482.21,PLACEHOLDER - replace with real targets
+2014-09-01,Government,Mexico,Amarilla,572599.64,441544.09,PLACEHOLDER - replace with real targets
+2014-09-01,Government,Mexico,Montana,14249.66,11325.84,PLACEHOLDER - replace with real targets
+2014-09-01,Government,Mexico,Paseo,58870.22,32059.65,PLACEHOLDER - replace with real targets
+2014-09-01,Government,United States of America,Amarilla,667393.41,530673.71,PLACEHOLDER - replace with real targets
+2014-09-01,Government,United States of America,Montana,14425.0,11141.23,PLACEHOLDER - replace with real targets
+2014-09-01,Government,United States of America,Paseo,20888.38,10553.32,PLACEHOLDER - replace with real targets
+2014-09-01,Midmarket,Canada,Paseo,3034.22,2099.04,PLACEHOLDER - replace with real targets
+2014-09-01,Midmarket,France,Paseo,37449.15,26713.13,PLACEHOLDER - replace with real targets
+2014-09-01,Midmarket,Germany,Paseo,11723.13,7674.04,PLACEHOLDER - replace with real targets
+2014-09-01,Midmarket,Mexico,Paseo,40518.68,27259.22,PLACEHOLDER - replace with real targets
+2014-09-01,Midmarket,United States of America,Paseo,25097.75,19832.82,PLACEHOLDER - replace with real targets
+2014-09-01,Small Business,Canada,VTT,589497.54,523328.6,PLACEHOLDER - replace with real targets
+2014-09-01,Small Business,France,VTT,648440.05,528917.32,PLACEHOLDER - replace with real targets
+2014-09-01,Small Business,Germany,VTT,313917.52,269960.62,PLACEHOLDER - replace with real targets
+2014-09-01,Small Business,Mexico,VTT,111445.81,105191.17,PLACEHOLDER - replace with real targets
+2014-09-01,Small Business,United States of America,VTT,550961.58,505722.44,PLACEHOLDER - replace with real targets
+2014-10-01,Channel Partners,Canada,Carretera,15207.79,3953.84,PLACEHOLDER - replace with real targets
+2014-10-01,Channel Partners,Canada,Paseo,13825.15,3440.65,PLACEHOLDER - replace with real targets
+2014-10-01,Channel Partners,France,Amarilla,12899.29,3726.05,PLACEHOLDER - replace with real targets
+2014-10-01,Channel Partners,France,Paseo,15555.7,4586.52,PLACEHOLDER - replace with real targets
+2014-10-01,Channel Partners,Germany,Amarilla,4503.27,1246.56,PLACEHOLDER - replace with real targets
+2014-10-01,Channel Partners,Germany,Velo,4775.54,1361.75,PLACEHOLDER - replace with real targets
+2014-10-01,Channel Partners,Mexico,Amarilla,4110.0,1181.33,PLACEHOLDER - replace with real targets
+2014-10-01,Channel Partners,Mexico,Velo,3944.47,1150.49,PLACEHOLDER - replace with real targets
+2014-10-01,Channel Partners,United States of America,Amarilla,28729.27,8333.83,PLACEHOLDER - replace with real targets
+2014-10-01,Channel Partners,United States of America,Paseo,31824.09,9177.87,PLACEHOLDER - replace with real targets
+2014-10-01,Enterprise,Canada,Paseo,215218.69,209411.18,PLACEHOLDER - replace with real targets
+2014-10-01,Enterprise,Canada,Velo,262718.43,255460.54,PLACEHOLDER - replace with real targets
+2014-10-01,Enterprise,France,Carretera,294799.16,322783.84,PLACEHOLDER - replace with real targets
+2014-10-01,Enterprise,France,Paseo,263235.94,277447.49,PLACEHOLDER - replace with real targets
+2014-10-01,Enterprise,Germany,Carretera,105697.58,116410.67,PLACEHOLDER - replace with real targets
+2014-10-01,Enterprise,Germany,Paseo,118071.25,130761.05,PLACEHOLDER - replace with real targets
+2014-10-01,Enterprise,Mexico,Carretera,215512.37,230524.76,PLACEHOLDER - replace with real targets
+2014-10-01,Enterprise,Mexico,Paseo,229471.43,255185.52,PLACEHOLDER - replace with real targets
+2014-10-01,Enterprise,United States of America,Paseo,113492.91,113989.17,PLACEHOLDER - replace with real targets
+2014-10-01,Enterprise,United States of America,Velo,114401.7,119007.44,PLACEHOLDER - replace with real targets
+2014-10-01,Government,Canada,Amarilla,448512.59,358081.59,PLACEHOLDER - replace with real targets
+2014-10-01,Government,Canada,Montana,36823.97,25203.2,PLACEHOLDER - replace with real targets
+2014-10-01,Government,Canada,Paseo,22711.43,13012.39,PLACEHOLDER - replace with real targets
+2014-10-01,Government,Canada,Velo,424101.4,343980.89,PLACEHOLDER - replace with real targets
+2014-10-01,Government,France,Amarilla,10140.12,8611.56,PLACEHOLDER - replace with real targets
+2014-10-01,Government,France,Montana,37996.36,21011.08,PLACEHOLDER - replace with real targets
+2014-10-01,Government,France,Paseo,9196.97,7809.57,PLACEHOLDER - replace with real targets
+2014-10-01,Government,France,VTT,680396.12,516776.83,PLACEHOLDER - replace with real targets
+2014-10-01,Government,France,Velo,772851.23,579434.95,PLACEHOLDER - replace with real targets
+2014-10-01,Government,Germany,Paseo,6096.06,3906.5,PLACEHOLDER - replace with real targets
+2014-10-01,Government,Germany,VTT,909795.5,680969.56,PLACEHOLDER - replace with real targets
+2014-10-01,Government,Germany,Velo,1071147.64,822421.2,PLACEHOLDER - replace with real targets
+2014-10-01,Government,Mexico,Carretera,540885.29,407476.54,PLACEHOLDER - replace with real targets
+2014-10-01,Government,Mexico,Paseo,34264.01,22866.8,PLACEHOLDER - replace with real targets
+2014-10-01,Government,Mexico,VTT,542788.78,415346.13,PLACEHOLDER - replace with real targets
+2014-10-01,Government,Mexico,Velo,17802.36,10242.75,PLACEHOLDER - replace with real targets
+2014-10-01,Government,United States of America,Amarilla,7312.78,5075.04,PLACEHOLDER - replace with real targets
+2014-10-01,Government,United States of America,Montana,30312.35,15047.42,PLACEHOLDER - replace with real targets
+2014-10-01,Government,United States of America,Paseo,7794.71,5601.58,PLACEHOLDER - replace with real targets
+2014-10-01,Government,United States of America,VTT,273079.84,230330.96,PLACEHOLDER - replace with real targets
+2014-10-01,Government,United States of America,Velo,354872.25,284535.25,PLACEHOLDER - replace with real targets
+2014-10-01,Midmarket,Canada,Paseo,20098.66,15326.11,PLACEHOLDER - replace with real targets
+2014-10-01,Midmarket,Canada,VTT,20272.9,15775.19,PLACEHOLDER - replace with real targets
+2014-10-01,Midmarket,France,Paseo,15344.38,11461.59,PLACEHOLDER - replace with real targets
+2014-10-01,Midmarket,France,VTT,15465.99,11372.01,PLACEHOLDER - replace with real targets
+2014-10-01,Midmarket,Germany,Paseo,16444.99,12809.32,PLACEHOLDER - replace with real targets
+2014-10-01,Midmarket,Germany,VTT,13344.04,10321.92,PLACEHOLDER - replace with real targets
+2014-10-01,Midmarket,Mexico,Montana,27371.25,19032.81,PLACEHOLDER - replace with real targets
+2014-10-01,Midmarket,Mexico,Paseo,27786.84,19081.93,PLACEHOLDER - replace with real targets
+2014-10-01,Midmarket,United States of America,Paseo,16219.05,11547.11,PLACEHOLDER - replace with real targets
+2014-10-01,Midmarket,United States of America,VTT,16594.59,11893.95,PLACEHOLDER - replace with real targets
+2014-10-01,Small Business,Canada,Carretera,385346.43,363676.21,PLACEHOLDER - replace with real targets
+2014-10-01,Small Business,Canada,VTT,347443.64,326591.65,PLACEHOLDER - replace with real targets
+2014-10-01,Small Business,France,Carretera,571064.26,502872.55,PLACEHOLDER - replace with real targets
+2014-10-01,Small Business,France,Montana,658676.57,604182.7,PLACEHOLDER - replace with real targets
+2014-10-01,Small Business,Germany,Carretera,601267.97,526515.25,PLACEHOLDER - replace with real targets
+2014-10-01,Small Business,Germany,Montana,602882.86,513035.32,PLACEHOLDER - replace with real targets
+2014-10-01,Small Business,Mexico,Amarilla,144917.38,145402.68,PLACEHOLDER - replace with real targets
+2014-10-01,Small Business,Mexico,Montana,148014.96,144851.12,PLACEHOLDER - replace with real targets
+2014-10-01,Small Business,United States of America,Carretera,232944.46,225397.58,PLACEHOLDER - replace with real targets
+2014-10-01,Small Business,United States of America,VTT,252237.8,250803.69,PLACEHOLDER - replace with real targets
+2014-11-01,Channel Partners,Canada,Montana,25585.76,6843.27,PLACEHOLDER - replace with real targets
+2014-11-01,Channel Partners,France,Montana,25123.39,6638.18,PLACEHOLDER - replace with real targets
+2014-11-01,Channel Partners,Germany,Montana,28906.12,7646.02,PLACEHOLDER - replace with real targets
+2014-11-01,Channel Partners,Mexico,Montana,8080.46,2023.68,PLACEHOLDER - replace with real targets
+2014-11-01,Channel Partners,United States of America,Montana,32695.68,8789.33,PLACEHOLDER - replace with real targets
+2014-11-01,Enterprise,Canada,VTT,308549.18,323473.26,PLACEHOLDER - replace with real targets
+2014-11-01,Enterprise,France,VTT,216068.18,204481.57,PLACEHOLDER - replace with real targets
+2014-11-01,Enterprise,Germany,VTT,64414.86,71471.87,PLACEHOLDER - replace with real targets
+2014-11-01,Enterprise,Mexico,VTT,101844.68,106942.45,PLACEHOLDER - replace with real targets
+2014-11-01,Enterprise,United States of America,VTT,284643.17,304485.89,PLACEHOLDER - replace with real targets
+2014-11-01,Government,Canada,Amarilla,19999.23,10516.6,PLACEHOLDER - replace with real targets
+2014-11-01,Government,Canada,Paseo,210640.18,185881.49,PLACEHOLDER - replace with real targets
+2014-11-01,Government,Canada,Velo,11348.75,9010.0,PLACEHOLDER - replace with real targets
+2014-11-01,Government,France,Amarilla,16695.06,8446.72,PLACEHOLDER - replace with real targets
+2014-11-01,Government,France,Paseo,478998.6,393559.89,PLACEHOLDER - replace with real targets
+2014-11-01,Government,France,Velo,4871.81,3484.93,PLACEHOLDER - replace with real targets
+2014-11-01,Government,Germany,Amarilla,28846.19,15456.05,PLACEHOLDER - replace with real targets
+2014-11-01,Government,Germany,Paseo,100292.79,86203.57,PLACEHOLDER - replace with real targets
+2014-11-01,Government,Germany,Velo,16140.17,12583.23,PLACEHOLDER - replace with real targets
+2014-11-01,Government,Mexico,Amarilla,28548.85,16051.7,PLACEHOLDER - replace with real targets
+2014-11-01,Government,Mexico,Paseo,326631.29,282835.97,PLACEHOLDER - replace with real targets
+2014-11-01,Government,Mexico,Velo,9670.98,7172.32,PLACEHOLDER - replace with real targets
+2014-11-01,Government,United States of America,Amarilla,23924.47,11918.83,PLACEHOLDER - replace with real targets
+2014-11-01,Government,United States of America,Paseo,337912.38,285147.64,PLACEHOLDER - replace with real targets
+2014-11-01,Government,United States of America,Velo,3645.13,2819.73,PLACEHOLDER - replace with real targets
+2014-11-01,Midmarket,Canada,Carretera,31297.73,23172.61,PLACEHOLDER - replace with real targets
+2014-11-01,Midmarket,France,Carretera,6401.76,4737.04,PLACEHOLDER - replace with real targets
+2014-11-01,Midmarket,Germany,Carretera,20468.76,16109.33,PLACEHOLDER - replace with real targets
+2014-11-01,Midmarket,Mexico,Carretera,41048.61,29358.79,PLACEHOLDER - replace with real targets
+2014-11-01,Midmarket,United States of America,Carretera,31932.78,22682.77,PLACEHOLDER - replace with real targets
+2014-11-01,Small Business,Canada,Paseo,375257.31,361835.4,PLACEHOLDER - replace with real targets
+2014-11-01,Small Business,France,Paseo,359500.67,320209.26,PLACEHOLDER - replace with real targets
+2014-11-01,Small Business,Germany,Paseo,381286.98,358928.21,PLACEHOLDER - replace with real targets
+2014-11-01,Small Business,Mexico,Paseo,622542.94,583301.63,PLACEHOLDER - replace with real targets
+2014-11-01,Small Business,United States of America,Paseo,908484.16,785302.52,PLACEHOLDER - replace with real targets
+2014-12-01,Channel Partners,Canada,Paseo,30794.32,8141.14,PLACEHOLDER - replace with real targets
+2014-12-01,Channel Partners,Canada,Velo,29589.08,7929.65,PLACEHOLDER - replace with real targets
+2014-12-01,Channel Partners,France,Paseo,13499.0,3375.51,PLACEHOLDER - replace with real targets
+2014-12-01,Channel Partners,France,Velo,11257.74,2954.35,PLACEHOLDER - replace with real targets
+2014-12-01,Channel Partners,Germany,Paseo,11165.63,3208.25,PLACEHOLDER - replace with real targets
+2014-12-01,Channel Partners,Germany,Velo,10423.65,2994.17,PLACEHOLDER - replace with real targets
+2014-12-01,Channel Partners,Mexico,Paseo,12910.31,3386.5,PLACEHOLDER - replace with real targets
+2014-12-01,Channel Partners,Mexico,Velo,13219.31,3348.14,PLACEHOLDER - replace with real targets
+2014-12-01,Channel Partners,United States of America,Paseo,10374.0,3032.42,PLACEHOLDER - replace with real targets
+2014-12-01,Channel Partners,United States of America,Velo,10407.03,3076.46,PLACEHOLDER - replace with real targets
+2014-12-01,Enterprise,Canada,Paseo,317311.5,303898.88,PLACEHOLDER - replace with real targets
+2014-12-01,Enterprise,Canada,VTT,353057.15,342139.23,PLACEHOLDER - replace with real targets
+2014-12-01,Enterprise,France,Montana,165411.06,160692.38,PLACEHOLDER - replace with real targets
+2014-12-01,Enterprise,France,Paseo,150299.65,145209.47,PLACEHOLDER - replace with real targets
+2014-12-01,Enterprise,Germany,Montana,188179.67,190331.11,PLACEHOLDER - replace with real targets
+2014-12-01,Enterprise,Germany,Paseo,184063.0,183141.82,PLACEHOLDER - replace with real targets
+2014-12-01,Enterprise,Mexico,Montana,145649.75,144414.7,PLACEHOLDER - replace with real targets
+2014-12-01,Enterprise,Mexico,Paseo,136222.42,135475.94,PLACEHOLDER - replace with real targets
+2014-12-01,Enterprise,United States of America,Montana,355233.67,373212.21,PLACEHOLDER - replace with real targets
+2014-12-01,Enterprise,United States of America,Paseo,315484.19,335477.36,PLACEHOLDER - replace with real targets
+2014-12-01,Government,Canada,Carretera,1090439.74,847737.75,PLACEHOLDER - replace with real targets
+2014-12-01,Government,Canada,Paseo,993044.91,762876.11,PLACEHOLDER - replace with real targets
+2014-12-01,Government,Canada,VTT,49926.1,27736.45,PLACEHOLDER - replace with real targets
+2014-12-01,Government,Canada,Velo,9272.61,7048.86,PLACEHOLDER - replace with real targets
+2014-12-01,Government,France,Carretera,773405.47,578653.93,PLACEHOLDER - replace with real targets
+2014-12-01,Government,France,Paseo,806181.67,606523.18,PLACEHOLDER - replace with real targets
+2014-12-01,Government,France,VTT,23713.0,16892.34,PLACEHOLDER - replace with real targets
+2014-12-01,Government,Germany,Carretera,572363.83,429395.33,PLACEHOLDER - replace with real targets
+2014-12-01,Government,Germany,Paseo,494653.9,364459.2,PLACEHOLDER - replace with real targets
+2014-12-01,Government,Germany,VTT,27756.48,16025.23,PLACEHOLDER - replace with real targets
+2014-12-01,Government,Mexico,Carretera,394021.4,315143.01,PLACEHOLDER - replace with real targets
+2014-12-01,Government,Mexico,Paseo,417104.73,329668.09,PLACEHOLDER - replace with real targets
+2014-12-01,Government,Mexico,VTT,26072.23,15184.84,PLACEHOLDER - replace with real targets
+2014-12-01,Government,United States of America,Carretera,100760.52,76321.61,PLACEHOLDER - replace with real targets
+2014-12-01,Government,United States of America,Paseo,152032.82,105695.61,PLACEHOLDER - replace with real targets
+2014-12-01,Government,United States of America,VTT,59157.8,31852.31,PLACEHOLDER - replace with real targets
+2014-12-01,Midmarket,Canada,Carretera,31374.94,23905.09,PLACEHOLDER - replace with real targets
+2014-12-01,Midmarket,Canada,Montana,31812.45,24753.54,PLACEHOLDER - replace with real targets
+2014-12-01,Midmarket,France,Amarilla,24944.07,18760.38,PLACEHOLDER - replace with real targets
+2014-12-01,Midmarket,France,Montana,26189.86,19117.54,PLACEHOLDER - replace with real targets
+2014-12-01,Midmarket,Germany,Amarilla,10098.85,7461.49,PLACEHOLDER - replace with real targets
+2014-12-01,Midmarket,Germany,Montana,10655.12,7919.15,PLACEHOLDER - replace with real targets
+2014-12-01,Midmarket,Mexico,Amarilla,25371.54,19115.95,PLACEHOLDER - replace with real targets
+2014-12-01,Midmarket,Mexico,Montana,28897.05,21865.15,PLACEHOLDER - replace with real targets
+2014-12-01,Midmarket,United States of America,Amarilla,9617.51,6239.55,PLACEHOLDER - replace with real targets
+2014-12-01,Midmarket,United States of America,Montana,8183.55,5601.54,PLACEHOLDER - replace with real targets
+2014-12-01,Small Business,Canada,Amarilla,549967.97,464643.0,PLACEHOLDER - replace with real targets
+2014-12-01,Small Business,Canada,Paseo,616791.05,537821.88,PLACEHOLDER - replace with real targets
+2014-12-01,Small Business,France,Amarilla,239795.8,223085.28,PLACEHOLDER - replace with real targets
+2014-12-01,Small Business,France,Velo,215809.22,193884.03,PLACEHOLDER - replace with real targets
+2014-12-01,Small Business,Germany,Amarilla,386412.79,329573.68,PLACEHOLDER - replace with real targets
+2014-12-01,Small Business,Germany,Velo,343256.69,304361.83,PLACEHOLDER - replace with real targets
+2014-12-01,Small Business,Mexico,Amarilla,190122.52,172859.96,PLACEHOLDER - replace with real targets
+2014-12-01,Small Business,Mexico,Velo,166803.09,146797.59,PLACEHOLDER - replace with real targets
+2014-12-01,Small Business,United States of America,Amarilla,391085.64,355554.18,PLACEHOLDER - replace with real targets
+2014-12-01,Small Business,United States of America,Velo,373319.97,341584.0,PLACEHOLDER - replace with real targets
